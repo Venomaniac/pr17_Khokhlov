@@ -1,0 +1,54 @@
+﻿<Page x:Class="pr17_Khokhlov.pr17_2"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:pr17_Khokhlov"
+      mc:Ignorable="d" 
+      d:DesignHeight="500" d:DesignWidth="750"
+      Title="pr17_2">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Введите элементы массива (через пробел):" FontWeight="Bold"/>
+        <TextBox x:Name="InputArrayTextBox" Grid.Row="1" Height="80" TextWrapping="Wrap" 
+             AcceptsReturn="True" Margin="0,5,0,10"
+             Text="abc 123 def/456 ghi 7/89 jkl"/>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,0,0,10">
+            <Button x:Name="ProcessButton" Content="Выполнить" 
+                Click="ProcessButton_Click" Width="120" Height="30" Margin="0,0,10,0"/>
+            <Button x:Name="ClearButton" Content="Очистить" 
+                Click="ClearButton_Click" Width="100" Height="30"/>
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="3" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <GroupBox Header="А) Цифры" Margin="0,0,0,10">
+                    <TextBox x:Name="DigitsResultTextBox" IsReadOnly="True" 
+                         TextWrapping="Wrap" Height="60"/>
+                </GroupBox>
+
+                <GroupBox Header="Б) Элементы до '/'" Margin="0,0,0,10">
+                    <TextBox x:Name="BeforeSlashResultTextBox" IsReadOnly="True" 
+                         TextWrapping="Wrap" Height="60"/>
+                </GroupBox>
+
+                <GroupBox Header="В) Элементы после '/'" Margin="0,0,0,10">
+                    <TextBox x:Name="AfterSlashResultTextBox" IsReadOnly="True" 
+                         TextWrapping="Wrap" Height="80"/>
+                </GroupBox>
+            </StackPanel>
+        </ScrollViewer>
+
+        <TextBlock x:Name="StatusTextBlock" Grid.Row="4" Text="Готов" 
+               Foreground="Gray" Margin="0,10,0,0"/>
+    </Grid>
+</Page>
