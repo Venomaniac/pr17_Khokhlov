@@ -1,30 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\",
+  "WorkspaceRootPath": "C:\\pr17_Khokhlov\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|c:\\users\\rodio\\onedrive\\desktop\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_khokhlov\\pr17_khokhlov\\pr17_1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|solutionrelative:pr17_khokhlov\\pr17_1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|c:\\users\\rodio\\onedrive\\desktop\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_khokhlov\\pr17_khokhlov\\pr17_2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|solutionrelative:pr17_khokhlov\\pr17_2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|c:\\users\\rodio\\onedrive\\desktop\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_khokhlov\\pr17_khokhlov\\pr17_1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|C:\\pr17_Khokhlov\\pr17_khokhlov\\pr17_1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|solutionrelative:pr17_khokhlov\\pr17_1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|c:\\users\\rodio\\onedrive\\desktop\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_khokhlov\\pr17_khokhlov\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|c:\\pr17_khokhlov\\pr17_khokhlov\\pr17_2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|solutionrelative:pr17_khokhlov\\pr17_2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|C:\\pr17_Khokhlov\\pr17_khokhlov\\pr17_1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|solutionrelative:pr17_khokhlov\\pr17_1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|C:\\pr17_Khokhlov\\pr17_khokhlov\\pr17_2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|solutionrelative:pr17_khokhlov\\pr17_2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|C:\\pr17_Khokhlov\\pr17_khokhlov\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|solutionrelative:pr17_khokhlov\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_khokhlov\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|C:\\pr17_Khokhlov\\pr17_khokhlov\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|solutionrelative:pr17_khokhlov\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|c:\\users\\rodio\\onedrive\\desktop\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_khokhlov\\pr17_khokhlov\\pr17_2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{66CCBC42-8B3F-42E2-B85D-27B6CD08C947}|pr17_Khokhlov\\pr17_Khokhlov.csproj|solutionrelative:pr17_khokhlov\\pr17_2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,61 +58,58 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "pr17_2.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_2.xaml.cs",
+              "DocumentMoniker": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_2.xaml.cs",
               "RelativeDocumentMoniker": "pr17_Khokhlov\\pr17_2.xaml.cs",
-              "ToolTip": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_2.xaml.cs",
+              "ToolTip": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_2.xaml.cs",
               "RelativeToolTip": "pr17_Khokhlov\\pr17_2.xaml.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAkwA4AAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-18T10:45:37.252Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "pr17_2.xaml",
-              "DocumentMoniker": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_2.xaml",
+              "DocumentMoniker": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_2.xaml",
               "RelativeDocumentMoniker": "pr17_Khokhlov\\pr17_2.xaml",
-              "ToolTip": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_2.xaml",
+              "ToolTip": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_2.xaml",
               "RelativeToolTip": "pr17_Khokhlov\\pr17_2.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-18T10:43:53.053Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "pr17_1.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_1.xaml.cs",
-              "RelativeDocumentMoniker": "pr17_Khokhlov\\pr17_1.xaml.cs",
-              "ToolTip": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_1.xaml.cs*",
-              "RelativeToolTip": "pr17_Khokhlov\\pr17_1.xaml.cs*",
-              "ViewState": "AgIAADsAAAAAAAAAAAAgwFAAAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-18T10:26:58.838Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "pr17_Khokhlov\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\MainWindow.xaml",
-              "RelativeToolTip": "pr17_Khokhlov\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-18T08:01:16.505Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-18T10:43:53.053Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "pr17_1.xaml.cs",
+              "DocumentMoniker": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_1.xaml.cs",
+              "RelativeDocumentMoniker": "pr17_Khokhlov\\pr17_1.xaml.cs",
+              "ToolTip": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_1.xaml.cs",
+              "RelativeToolTip": "pr17_Khokhlov\\pr17_1.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T10:26:58.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "pr17_Khokhlov\\MainWindow.xaml",
+              "ToolTip": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\MainWindow.xaml",
+              "RelativeToolTip": "pr17_Khokhlov\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-18T08:01:16.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "pr17_1.xaml",
-              "DocumentMoniker": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_1.xaml",
+              "DocumentMoniker": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_1.xaml",
               "RelativeDocumentMoniker": "pr17_Khokhlov\\pr17_1.xaml",
-              "ToolTip": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_1.xaml",
+              "ToolTip": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\pr17_1.xaml",
               "RelativeToolTip": "pr17_Khokhlov\\pr17_1.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-05-18T10:22:41.11Z",
@@ -120,16 +117,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "pr17_Khokhlov\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\rodio\\OneDrive\\Desktop\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\pr17_Khokhlov\\pr17_Khokhlov\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\pr17_Khokhlov\\pr17_Khokhlov\\MainWindow.xaml.cs",
               "RelativeToolTip": "pr17_Khokhlov\\MainWindow.xaml.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAvwB4AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-18T08:01:12.806Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-18T08:01:12.806Z"
             }
           ]
         }
